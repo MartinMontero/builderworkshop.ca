@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The static site. Cloudflare Workers Builds runs `npm run build`, then
+  // `npx wrangler deploy` from the repo root, and needs this file to know what
+  // to ship. The chat guide is a separate Worker: see worker/wrangler.jsonc.
+  "name": "builderworkshop-ca",
+  "compatibility_date": "2026-08-20",
+  "assets": {
+    "directory": "./dist"
+  }
+}
