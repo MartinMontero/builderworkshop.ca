@@ -14,7 +14,9 @@
 
   A stop with no `url` renders as "link coming" instead of a dead link.
 
-  YG Build Club sits at −1 → 0 because that is how it describes itself.
+  YG Build Club appears on both −2 → −1 and −1 → 0: it describes itself as a
+  pre-incubator for −1 → 0, and its open Saturdays also suit people who have
+  not yet picked a project. Each card gives its own reason in `note`.
 */
 
 export type StopKind = 'COMMUNITY' | 'MEETUP' | 'HACKATHON' | 'PROGRAM' | 'CALENDAR';
@@ -48,6 +50,11 @@ export const LAUNCHPAD: LaunchStage[] = [
     ],
     nextStep: 'Pick one thing and start building it, in a room with other builders.',
     stops: [
+      {
+        assetId: 'ygbuildclub',
+        kind: 'COMMUNITY',
+        note: 'A third space to work on your project instead of alone at the dining table. Free, every Saturday, and nobody asks you to have it figured out.',
+      },
       {
         assetId: 'buildersguild',
         kind: 'MEETUP',
