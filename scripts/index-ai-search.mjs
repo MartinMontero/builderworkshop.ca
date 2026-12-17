@@ -130,6 +130,21 @@ async function cf(url, init = {}) {
   return json;
 }
 
+// 0. preflight: never empty the index if the instance cannot accept uploads.
+//    A paused instance rejects every upload, and deleting first would leave
+//    the guide with nothing to search.
+{
+  const inst = await cf(`${API}/accounts/${ACCOUNT}/ai-search/instances/${INSTANCE}`);
+  const r = inst.result || {};
+  if (r.paused || r.enable === false) {
+    console.error(
+      `Instance "${INSTANCE}" is not accepting uploads (paused=${r.paused}, status=${r.status}). ` +
+        `Nothing was deleted. Resume it: npx wrangler ai-search update ${INSTANCE} --paused false`,
+    );
+    process.exit(1);
+  }
+}
+
 // 1. clear existing items so this is a clean re-sync
 console.log(`Listing existing items in "${INSTANCE}"...`);
 const PER_PAGE = 50; // API caps per_page at 50
