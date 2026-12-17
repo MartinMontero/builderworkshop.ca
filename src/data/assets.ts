@@ -350,13 +350,13 @@ export const ASSETS: Asset[] = [
     verified: '2026-08',
   },
   {
-    id: 'tractionwar',
+    id: 'momentum-vancouver-shipped',
     stages: ['ZERO → ONE'],
-    name: 'TractionWar',
+    name: 'Vancouver Shipped (MOMENTUM)',
     category: 'Programs & Accelerators',
     url: 'https://momentum.builders/vancouver-shipped',
     blurb:
-      'A MOMENTUM program for building a prototype, finding your first users and bringing the project to a Demo Day, held at Northeastern University in downtown Vancouver. Formerly Vancouver Shipped, whose 2026 run was October 20 to December 1.',
+      'A program for building a prototype, finding first users and presenting at a Demo Day, held at Northeastern University in downtown Vancouver from October 20 to December 1, 2026.',
     location: 'Northeastern University · Downtown',
     verified: '2026-12',
   },

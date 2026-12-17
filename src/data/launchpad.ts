@@ -90,7 +90,7 @@ export const LAUNCHPAD: LaunchStage[] = [
         note: 'Calls itself a pre-incubator for the stretch from −1 to 0. Free, every Saturday: bring the half-baked idea and build it into something you can show people.',
       },
       {
-        assetId: 'tractionwar',
+        assetId: 'momentum-vancouver-shipped',
         kind: 'PROGRAM',
         note: 'Build a prototype, find your first users and bring it to a Demo Day — the step from idea to first traction.',
       },
