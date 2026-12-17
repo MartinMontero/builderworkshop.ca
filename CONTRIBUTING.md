@@ -12,7 +12,7 @@ The directory is community-sourced — this is how to add or correct a player.
    - `capabilities` — optional list from `CAPABILITY_LABELS` keys (3d-print, laser, cnc, wood, metal, electronics, robotics, glass, ceramics, recording, digitization). These power the "Make something" filters.
    - `verified` — set to the current `YYYY-MM` when you've confirmed the entry is accurate.
 3. **The array order is the printed ranking (01–N).** Move the entry to change its rank.
-4. Bump the counts in `src/sections/Hero.tsx` (players listed / venues on map), the directory heading in `src/sections/Directory.tsx` ("Forty-six ways in"), and the README ranking note.
+4. Bump the counts in `src/sections/Hero.tsx` (players listed / venues on map), the directory heading in `src/sections/Directory.tsx` ("Fifty-four ways in"), and the README ranking note.
 
 ## Verify locally
 

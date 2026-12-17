@@ -161,7 +161,7 @@ export default function AssetMap() {
             </h2>
           </div>
           <p className="max-w-sm text-sm leading-relaxed text-[var(--ink)]/60">
-            Twenty-seven physical venues pinned across British Columbia — powered by OpenStreetMap.
+            Twenty-eight physical venues pinned across British Columbia — powered by OpenStreetMap.
             Filter by what you want to make; program-based players are in the directory below.
           </p>
         </div>

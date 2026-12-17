@@ -75,7 +75,7 @@ export const CAPABILITY_LABELS: Record<string, string> = {
   digitization: 'Digitization',
 };
 
-// Array order = directory ranking (01–46).
+// Array order = directory ranking (01–55, including one closed entry).
 export const ASSETS: Asset[] = [
   {
     id: 'dctrl',
@@ -221,15 +221,15 @@ export const ASSETS: Asset[] = [
     verified: '2026-08',
   },
   {
-    id: 'bcai',
+    id: 'ainbc',
     stages: ['ZERO → ONE'],
-    name: 'BC + AI Ecosystem',
+    name: 'AInBC',
     category: 'Community & Events',
-    url: 'https://bc-ai.ca/',
+    url: 'https://ainbc.ai/',
     blurb:
-      'Member-supported nonprofit AI community — recurring meetups, working groups and a public-interest voice for responsible, human-centric AI in British Columbia.',
+      'The AI Network of British Columbia, founded in 2019 — a community that connects industry, academia and government across 100+ organizations, with events, briefing notes and a public voice for applied AI in the province.',
     location: 'Province-wide',
-    verified: '2026-08',
+    verified: '2026-12',
   },
   {
     id: 'northhouse',
@@ -372,6 +372,17 @@ export const ASSETS: Asset[] = [
     verified: '2026-08',
     lat: 49.2516823,
     lng: -122.9677019,
+  },
+  {
+    id: 'bcai',
+    stages: ['ZERO → ONE'],
+    name: 'BC + AI Ecosystem',
+    category: 'Community & Events',
+    url: 'https://bc-ai.ca/',
+    blurb:
+      'Member-supported nonprofit AI community — recurring meetups, working groups and a public-interest voice for responsible, human-centric AI in British Columbia.',
+    location: 'Province-wide',
+    verified: '2026-08',
   },
   {
     id: 'youngguns',
@@ -687,6 +698,65 @@ export const ASSETS: Asset[] = [
       'North Vancouver venture studio and incubator for robotics, IoT and AR/VR ventures — taking teams from idea to prototype, with Canada Startup Visa access and direct funding.',
     location: 'North Vancouver',
     verified: '2026-08',
+  },
+  {
+    id: 'netca',
+    stages: ['ONE → MVP'],
+    name: 'Netca',
+    category: 'Spaces & Places',
+    url: 'https://netca.ca/',
+    blurb:
+      'A co-manufacturing workspace for hardware founders — workshop access, an on-site Red Seal machinist, workbench and storage, seven-day access, and a monthly builder event series. Applications are open for a founding cohort.',
+    location: '1356 Frances St · Strathcona',
+    verified: '2026-12',
+    lat: 49.2794563,
+    lng: -123.0755495,
+  },
+  {
+    id: 'alexic',
+    stages: ['ZERO → ONE', 'ONE → MVP'],
+    name: 'Alexander Innovation Centre',
+    category: 'Programs & Accelerators',
+    url: 'https://www.alexic.ca/',
+    blurb:
+      'The technology, research and startup hub of Alexander College — a Founders Lab with mentors and entrepreneurs-in-residence, an AI accelerator, corporate AI training, applied research, and regular Innovation Nights.',
+    location: '570 Dunsmuir St · Downtown',
+    verified: '2026-12',
+    lat: 49.282648,
+    lng: -123.1154321,
+  },
+  {
+    id: 'ygbuildclub',
+    stages: ['ZERO → ONE'],
+    name: 'YG Build Club',
+    category: 'Community & Events',
+    url: 'https://ygbuildclub.com/',
+    blurb:
+      'A free weekly Saturday co-working club for students and young professionals building a side project or early idea — bring your project, build next to others, and show what moved. Registration is through Luma.',
+    location: 'Weekly, Saturdays · Vancouver',
+    verified: '2026-12',
+  },
+  {
+    id: 'buildersguild',
+    stages: ['ZERO → ONE', 'ONE → MVP'],
+    name: 'AI Builders Guild',
+    category: 'Community & Events',
+    url: 'https://buildersguild.dev/',
+    blurb:
+      'A community of founders and engineers building with AI — monthly meetups, weekend sprints and live demo nights where five builders show what they shipped. Events are free to attend.',
+    location: 'Monthly events · Vancouver',
+    verified: '2026-12',
+  },
+  {
+    id: 'momentum-vancouver-shipped',
+    stages: ['ZERO → ONE'],
+    name: 'Vancouver Shipped (MOMENTUM)',
+    category: 'Programs & Accelerators',
+    url: 'https://momentum.builders/vancouver-shipped',
+    blurb:
+      'A program for building a prototype, finding first users and presenting at a Demo Day, held at Northeastern University in downtown Vancouver from October 20 to December 1, 2026.',
+    location: 'Northeastern University · Downtown',
+    verified: '2026-12',
   },
 ];
 

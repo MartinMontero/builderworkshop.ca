@@ -137,7 +137,7 @@ jobs:
 ## Adding / editing players
 
 All ecosystem data lives in one file: `src/data/assets.ts`.
-Each entry has a name, category, URL, blurb, location, optional `lat`/`lng` (entries with coordinates are pinned on the asset map; entries without appear in the directory only), optional `capabilities` (equipment/facilities — these power the map's "Make something" filters), and a `verified` stamp (`YYYY-MM`). **Array order = the directory's numbered ranking (01–46).** Categories, their colors, capability labels and the Pathways trails are defined in the same file.
+Each entry has a name, category, URL, blurb, location, optional `lat`/`lng` (entries with coordinates are pinned on the asset map; entries without appear in the directory only), optional `capabilities` (equipment/facilities — these power the map's "Make something" filters), and a `verified` stamp (`YYYY-MM`). **Array order = the directory's numbered ranking (01–55, including one closed entry).** Categories, their colors, capability labels and the Pathways trails are defined in the same file.
 
 **Freshness:** the directory is re-verified monthly. Each entry's `verified` stamp is bumped to the current month when it's re-checked; the oldest stamps are re-visited first. If a listing is wrong or has closed, email these3remain@gmail.com or open a PR.
 
