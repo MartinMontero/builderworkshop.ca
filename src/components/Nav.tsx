@@ -16,11 +16,12 @@ import { useEffect, useState } from 'react';
   is referenced by public/sitemap.xml — do not remove it.
 */
 const LINKS = [
-  { id: 'stack', n: '00', label: 'THE STACK', href: '#stack' },
-  { id: 'map', n: '01', label: 'THE MAP', href: '#map' },
-  { id: 'players', n: '02', label: 'THE PLAYERS', href: '#players' },
-  { id: 'pathways', n: '03', label: 'THE PATHS', href: '#pathways' },
-  { id: 'mission', n: '04', label: 'THE MISSION', href: '#mission' },
+  { id: 'stage', n: '00', label: 'FIND YOUR STAGE', href: '#stage' },
+  { id: 'stack', n: '01', label: 'THE STACK', href: '#stack' },
+  { id: 'map', n: '02', label: 'THE MAP', href: '#map' },
+  { id: 'players', n: '03', label: 'THE PLAYERS', href: '#players' },
+  { id: 'pathways', n: '04', label: 'THE PATHS', href: '#pathways' },
+  { id: 'mission', n: '05', label: 'THE MISSION', href: '#mission' },
 ];
 
 const PARTNERS = [

@@ -36,7 +36,7 @@ function links(): Array<{ id: string; label: string; href: string }> {
 
 /** Every id="..." rendered anywhere in the app's sections. */
 function anchors(): Set<string> {
-  const files = ['AssetMap', 'Contribute', 'Directory', 'Hero', 'Mission', 'Pathways'];
+  const files = ['AssetMap', 'Contribute', 'Directory', 'Hero', 'Mission', 'Pathways', 'StageFinder'];
   const found = new Set<string>();
   for (const f of files) {
     const src = readFileSync(join(root, 'src', 'sections', `${f}.tsx`), 'utf8');
@@ -47,7 +47,7 @@ function anchors(): Set<string> {
 
 test('every nav key is unique', () => {
   const ids = links().map((l) => l.id);
-  assert.equal(ids.length, 5);
+  assert.equal(ids.length, 6);
   assert.equal(new Set(ids).size, ids.length, `duplicate nav id — React would render one link wrong: ${ids}`);
 });
 

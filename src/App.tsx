@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import Nav from './components/Nav';
 import Marquee from './components/Marquee';
 import Hero from './sections/Hero';
+import StageFinder from './sections/StageFinder';
 import AssetMap from './sections/AssetMap';
 import Directory from './sections/Directory';
 import Pathways from './sections/Pathways';
@@ -51,6 +52,7 @@ export default function App() {
       <main>
         <Hero />
         <Marquee />
+        <StageFinder />
         <AssetMap />
         <Directory />
         <Pathways />
