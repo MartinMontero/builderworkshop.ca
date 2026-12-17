@@ -407,6 +407,17 @@ export const ASSETS: Asset[] = [
     lng: -123.089946,
   },
   {
+    id: 'youngguns',
+    stages: ['ZERO → ONE'],
+    name: 'Young Guns Studio',
+    category: 'Learning & Talent',
+    url: 'https://www.ygstudio.ca/',
+    blurb:
+      "Vancouver's premier art & design institute for ambitious students — portfolio programs and creative-intelligence training that have earned 900+ offers to top universities and $10M+ in scholarships.",
+    location: 'Vancouver',
+    verified: '2026-08',
+  },
+  {
     id: 'sfusurrey',
     stages: ['ZERO → ONE'],
     name: 'SFU Surrey',
@@ -431,28 +442,6 @@ export const ASSETS: Asset[] = [
     verified: '2026-08',
     lat: 49.2516823,
     lng: -122.9677019,
-  },
-  {
-    id: 'bcai',
-    stages: ['ZERO → ONE'],
-    name: 'BC + AI Ecosystem',
-    category: 'Community & Events',
-    url: 'https://bc-ai.ca/',
-    blurb:
-      'Member-supported nonprofit AI community — recurring meetups, working groups and a public-interest voice for responsible, human-centric AI in British Columbia.',
-    location: 'Province-wide',
-    verified: '2026-08',
-  },
-  {
-    id: 'youngguns',
-    stages: ['ZERO → ONE'],
-    name: 'Young Guns Studio',
-    category: 'Learning & Talent',
-    url: 'https://www.ygstudio.ca/',
-    blurb:
-      "Vancouver's premier art & design institute for ambitious students — portfolio programs and creative-intelligence training that have earned 900+ offers to top universities and $10M+ in scholarships.",
-    location: 'Vancouver',
-    verified: '2026-08',
   },
   {
     id: 'vsw',
@@ -556,6 +545,17 @@ export const ASSETS: Asset[] = [
     verified: '2026-08',
     lat: 49.2901038,
     lng: -123.1307386,
+  },
+  {
+    id: 'bcai',
+    stages: ['ZERO → ONE'],
+    name: 'BC + AI Ecosystem',
+    category: 'Community & Events',
+    url: 'https://bc-ai.ca/',
+    blurb:
+      'Member-supported nonprofit AI community — recurring meetups, working groups and a public-interest voice for responsible, human-centric AI in British Columbia.',
+    location: 'Province-wide',
+    verified: '2026-08',
   },
   {
     id: 'makerlabs',
