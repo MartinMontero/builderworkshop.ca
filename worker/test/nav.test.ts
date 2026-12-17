@@ -98,6 +98,37 @@ test('the new anchors clear the fixed nav', () => {
   assert.match(pathways, /id="pathways" className="scroll-anchor/);
 });
 
+test('nav order and numbering follow the page from top to bottom', () => {
+  // Where each anchor sits on the page: section order in App.tsx, then the
+  // position of the anchor inside its section file.
+  const app = readFileSync(join(root, 'src', 'App.tsx'), 'utf8');
+  const sections = [...app.matchAll(/<([A-Z][A-Za-z]+)\s*\/>/g)].map((m) => m[1]);
+  const position = (anchor: string): [number, number] => {
+    for (const [i, name] of sections.entries()) {
+      let src: string;
+      try {
+        src = readFileSync(join(root, 'src', 'sections', `${name}.tsx`), 'utf8');
+      } catch {
+        continue; // Nav, Marquee and other non-section components
+      }
+      const at = src.indexOf(`id="${anchor}"`);
+      if (at > -1) return [i, at];
+    }
+    throw new Error(`#${anchor} is not rendered by any section in App.tsx`);
+  };
+  const ordered = links().map((l) => ({ label: l.label, pos: position(l.href.slice(1)) }));
+  for (let i = 1; i < ordered.length; i++) {
+    const [a, b] = [ordered[i - 1].pos, ordered[i].pos];
+    assert.ok(
+      a[0] < b[0] || (a[0] === b[0] && a[1] < b[1]),
+      `${ordered[i - 1].label} is listed before ${ordered[i].label} but sits below it on the page`
+    );
+  }
+  const block = nav.slice(nav.indexOf('const LINKS = ['), nav.indexOf('];', nav.indexOf('const LINKS = [')));
+  const numbers = [...block.matchAll(/n:\s*'(\d+)'/g)].map((m) => m[1]);
+  assert.deepEqual(numbers, numbers.map((_, i) => String(i).padStart(2, '0')), `nav numbers must run 00, 01, 02…: ${numbers}`);
+});
+
 test('#paths survives — the sitemap points at it', () => {
   assert.match(sitemap, /#paths/);
   assert.match(pathways, /<section id="paths"/, 'removing #paths would break a published sitemap URL');

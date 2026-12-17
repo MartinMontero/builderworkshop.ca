@@ -14,12 +14,16 @@ import { useEffect, useState } from 'react';
   landed on the Stack and the pathways were unreachable from the nav. They now
   target the two anchors inside it. #paths itself is still a valid anchor and
   is referenced by public/sitemap.xml — do not remove it.
+
+  Order and numbering follow the page from top to bottom (App.tsx section
+  order, then #stack before #pathways inside Pathways.tsx), so the numbers
+  read as a table of contents. worker/test/nav.test.ts enforces this.
 */
 const LINKS = [
   { id: 'stage', n: '00', label: 'FIND YOUR STAGE', href: '#stage' },
-  { id: 'stack', n: '01', label: 'THE STACK', href: '#stack' },
-  { id: 'map', n: '02', label: 'THE MAP', href: '#map' },
-  { id: 'players', n: '03', label: 'THE PLAYERS', href: '#players' },
+  { id: 'map', n: '01', label: 'THE MAP', href: '#map' },
+  { id: 'players', n: '02', label: 'THE PLAYERS', href: '#players' },
+  { id: 'stack', n: '03', label: 'THE STACK', href: '#stack' },
   { id: 'pathways', n: '04', label: 'THE PATHS', href: '#pathways' },
   { id: 'mission', n: '05', label: 'THE MISSION', href: '#mission' },
 ];
