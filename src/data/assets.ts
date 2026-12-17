@@ -280,17 +280,6 @@ export const ASSETS: Asset[] = [
     verified: '2026-12',
   },
   {
-    id: 'momentum-vancouver-shipped',
-    stages: ['ZERO → ONE'],
-    name: 'Vancouver Shipped (MOMENTUM)',
-    category: 'Programs & Accelerators',
-    url: 'https://momentum.builders/vancouver-shipped',
-    blurb:
-      'A program for building a prototype, finding first users and presenting at a Demo Day, held at Northeastern University in downtown Vancouver from October 20 to December 1, 2026.',
-    location: 'Northeastern University · Downtown',
-    verified: '2026-12',
-  },
-  {
     id: 'northhouse',
     stages: ['ONE → MVP'],
     name: 'North House',
@@ -359,6 +348,17 @@ export const ASSETS: Asset[] = [
       "Western Canada's full-time, in-person pre-seed incubator — $12.5K day-one investment with up to $50K follow-on, a 24/7 downtown workspace and an investor trip to San Francisco.",
     location: 'Downtown Vancouver',
     verified: '2026-08',
+  },
+  {
+    id: 'momentum-vancouver-shipped',
+    stages: ['ZERO → ONE'],
+    name: 'Vancouver Shipped (MOMENTUM)',
+    category: 'Programs & Accelerators',
+    url: 'https://momentum.builders/vancouver-shipped',
+    blurb:
+      'A program for building a prototype, finding first users and presenting at a Demo Day, held at Northeastern University in downtown Vancouver from October 20 to December 1, 2026.',
+    location: 'Northeastern University · Downtown',
+    verified: '2026-12',
   },
   {
     id: 'foundersboost',
