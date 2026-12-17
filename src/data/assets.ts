@@ -238,7 +238,7 @@ export const ASSETS: Asset[] = [
     category: 'Community & Events',
     url: 'https://ygbuildclub.com/',
     blurb:
-      'A free weekly Saturday co-working club for students and young professionals building a side project or early idea — bring your project, build next to others, and show what moved. Registration is through Luma.',
+      'A free weekly Saturday co-working club in Vancouver for students and young professionals — a self-described pre-incubator for the stretch from −1 to 0. Bring a half-baked idea or side project, build next to others, and show what moved. Registration is through Luma.',
     location: 'Weekly, Saturdays · Vancouver',
     verified: '2026-12',
   },
@@ -350,13 +350,13 @@ export const ASSETS: Asset[] = [
     verified: '2026-08',
   },
   {
-    id: 'momentum-vancouver-shipped',
+    id: 'tractionwar',
     stages: ['ZERO → ONE'],
-    name: 'Vancouver Shipped (MOMENTUM)',
+    name: 'TractionWar',
     category: 'Programs & Accelerators',
     url: 'https://momentum.builders/vancouver-shipped',
     blurb:
-      'A program for building a prototype, finding first users and presenting at a Demo Day, held at Northeastern University in downtown Vancouver from October 20 to December 1, 2026.',
+      'A MOMENTUM program for building a prototype, finding your first users and bringing the project to a Demo Day, held at Northeastern University in downtown Vancouver. Formerly Vancouver Shipped, whose 2026 run was October 20 to December 1.',
     location: 'Northeastern University · Downtown',
     verified: '2026-12',
   },

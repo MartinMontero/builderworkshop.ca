@@ -13,6 +13,8 @@
   rung, which a directory blurb cannot say.
 
   A stop with no `url` renders as "link coming" instead of a dead link.
+
+  YG Build Club sits at −1 → 0 because that is how it describes itself.
 */
 
 export type StopKind = 'COMMUNITY' | 'MEETUP' | 'HACKATHON' | 'PROGRAM' | 'CALENDAR';
@@ -47,11 +49,6 @@ export const LAUNCHPAD: LaunchStage[] = [
     nextStep: 'Pick one thing and start building it, in a room with other builders.',
     stops: [
       {
-        assetId: 'ygbuildclub',
-        kind: 'COMMUNITY',
-        note: 'Free, every Saturday. Bring the half-formed idea; nobody asks you to have it figured out.',
-      },
-      {
         assetId: 'buildersguild',
         kind: 'MEETUP',
         note: 'Demo nights show what other people shipped with AI, and you can sign up to demo.',
@@ -81,8 +78,14 @@ export const LAUNCHPAD: LaunchStage[] = [
     nextStep: 'Put it in front of real people and get your first sign of traction.',
     stops: [
       {
-        name: 'TractionWar',
-        note: 'The stop for getting from idea to first traction.',
+        assetId: 'ygbuildclub',
+        kind: 'COMMUNITY',
+        note: 'Calls itself a pre-incubator for the stretch from −1 to 0. Free, every Saturday: bring the half-baked idea and build it into something you can show people.',
+      },
+      {
+        assetId: 'tractionwar',
+        kind: 'PROGRAM',
+        note: 'Build a prototype, find your first users and bring it to a Demo Day — the step from idea to first traction.',
       },
     ],
   },
