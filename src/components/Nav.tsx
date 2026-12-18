@@ -77,26 +77,26 @@ export default function Nav() {
         >
           <a href="#top" className="flex items-center gap-3 group" onClick={() => setOpen(false)}>
             <span className="block w-2.5 h-2.5 bg-[#d52b1e] group-hover:rotate-45 transition-transform duration-300" />
-            <span className="font-display text-lg md:text-xl tracking-wide uppercase">Builder Workshop</span>
+            <span className="font-display text-lg md:text-xl tracking-wide uppercase whitespace-nowrap">Builder Workshop</span>
           </a>
-          <nav className="hidden md:flex items-center gap-8" aria-label="Primary">
+          <nav className="hidden xl:flex items-center gap-6 min-[1680px]:gap-8" aria-label="Primary">
             {LINKS.map((l) => (
               <a
                 key={l.id}
                 href={l.href}
-                className="font-mono2 text-[11px] tracking-[0.18em] text-[var(--ink)]/75 hover:text-[var(--ink)] transition-colors"
+                className="font-mono2 text-[11px] tracking-[0.18em] whitespace-nowrap text-[var(--ink)]/75 hover:text-[var(--ink)] transition-colors"
               >
                 {l.label}
               </a>
             ))}
-            <span className="hidden xl:block w-px h-5 bg-[var(--line)]" />
+            <span className="hidden min-[1680px]:block w-px h-5 bg-[var(--line)]" />
             {PARTNERS.map((p) => (
               <a
                 key={p.label}
                 href={p.href}
                 target="_blank"
                 rel="noreferrer"
-                className="hidden xl:flex items-center gap-2 font-mono2 text-[10px] tracking-[0.14em] text-[var(--ink)]/60 hover:text-[var(--ink)] border border-[var(--line)] hover:border-[var(--forest)] px-3 py-2 transition-colors"
+                className="hidden min-[1680px]:flex items-center gap-2 whitespace-nowrap font-mono2 text-[10px] tracking-[0.14em] text-[var(--ink)]/60 hover:text-[var(--ink)] border border-[var(--line)] hover:border-[var(--forest)] px-3 py-2 transition-colors"
               >
                 <img src={p.icon} alt="" className="w-3.5 h-3.5 object-contain" />
                 {p.label}
@@ -104,13 +104,13 @@ export default function Nav() {
             ))}
             <a
               href="mailto:these3remain@gmail.com?subject=Add%20a%20player%20to%20the%20map"
-              className="font-mono2 text-[11px] tracking-[0.18em] bg-[var(--ink)] text-[var(--bg)] px-4 py-2 hover:bg-[var(--brand)] hover:text-[var(--brand-ink)] transition-colors"
+              className="font-mono2 text-[11px] tracking-[0.18em] whitespace-nowrap bg-[var(--ink)] text-[var(--bg)] px-4 py-2 hover:bg-[var(--brand)] hover:text-[var(--brand-ink)] transition-colors"
             >
               Add a player ↗
             </a>
             <button
               onClick={toggleTheme}
-              className="theme-toggle"
+              className="theme-toggle whitespace-nowrap"
               aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
               title={theme === 'dark' ? 'Light' : 'Dark'}
             >
@@ -118,7 +118,7 @@ export default function Nav() {
             </button>
           </nav>
           <button
-            className="md:hidden font-mono2 text-[11px] tracking-[0.18em] bg-[var(--ink)] text-[var(--bg)] px-3 py-2"
+            className="xl:hidden font-mono2 text-[11px] tracking-[0.18em] whitespace-nowrap bg-[var(--ink)] text-[var(--bg)] px-3 py-2"
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-label={open ? 'Close menu' : 'Open menu'}
@@ -130,7 +130,7 @@ export default function Nav() {
 
       {/* full-screen mobile menu */}
       <div
-        className={`fixed inset-0 z-[990] bg-[var(--bg)] flex flex-col justify-between px-5 pt-24 pb-8 transition-opacity duration-300 md:hidden ${
+        className={`fixed inset-0 z-[990] bg-[var(--bg)] flex flex-col justify-between px-5 pt-24 pb-8 transition-opacity duration-300 xl:hidden ${
           open ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
         aria-hidden={!open}
